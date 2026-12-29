@@ -1644,6 +1644,142 @@
           "url": "https://en.wikipedia.org/wiki/Discovery_of_the_tomb_of_Tutankhamun"
         }
       ]
+    },
+    {
+      "id": "arts-baumol-cost-disease",
+      "sphere": "arts",
+      "kind": "pattern",
+      "title": "Болезнь издержек: почему живой концерт дорожает быстрее машины",
+      "lede": "Заводы каждый год делают больше тем же числом людей. Квартет играет ту же музыку теми же четырьмя музыкантами, а платить им надо всё больше.",
+      "steps": [
+        "На заводах техника помогает рабочему делать больше за час",
+        "Производство растёт, и зарплаты там повышают без убытка",
+        "Театр и оркестр тоже повышают зарплаты, иначе люди уйдут",
+        "Но спектакль нельзя сыграть вдвое быстрее или вдвое меньшим составом",
+        "Каждый показ дорожает, и разницу покрывают билеты и дотации"
+      ],
+      "example": {
+        "text": "Баумоль и Боуэн описали это в книге об экономике театров и оркестров США. Любимый пример — струнный квартет: ему всегда нужны четверо.",
+        "year": "1966"
+      },
+      "terms": [
+        {
+          "id": "baumol-effect",
+          "term": "Baumol effect",
+          "def": "Рост зарплат и цен там, где труд почти не ускоряется, вслед за отраслями, где он ускоряется."
+        },
+        {
+          "id": "labor-productivity",
+          "term": "Labor productivity",
+          "def": "Сколько человек производит за час работы. У завода растёт с техникой, у скрипача на сцене — почти нет."
+        }
+      ],
+      "links": [
+        {
+          "sphere": "economy",
+          "text": "Так же дорожают школа и больница: учителя и медсестру трудно ускорить"
+        },
+        {
+          "sphere": "politics",
+          "text": "Отсюда вечный спор, сколько государство должно доплачивать театрам"
+        }
+      ],
+      "quiz": {
+        "q": "Почему оркестру приходится повышать зарплаты, даже если он играет столько же концертов?",
+        "options": [
+          "Музыканты каждый год играют быстрее",
+          "Иначе музыканты уйдут туда, где платят больше",
+          "Закон привязывает их зарплату к цене билета",
+          "Инструменты дешевеют, и деньги освобождаются"
+        ],
+        "answer": 1,
+        "why": "Оркестр соперничает за людей со всей экономикой. Зарплаты вокруг растут, а его выпуск — нет."
+      },
+      "sources": [
+        {
+          "publisher": "Wikipedia",
+          "title": "Baumol effect",
+          "url": "https://en.wikipedia.org/wiki/Baumol_effect"
+        },
+        {
+          "publisher": "Chicago Booth Review",
+          "title": "Diagnosing William Baumol's Cost Disease",
+          "url": "https://www.chicagobooth.edu/review/diagnosing-william-baumols-cost-disease"
+        },
+        {
+          "publisher": "Eastman School of Music",
+          "title": "Symphony Orchestra Economics: The Fundamental Challenge",
+          "url": "https://iml.esm.rochester.edu/polyphonic-archive/article/symphony-orchestra-economics-the-fundamental-challenge/index.html"
+        }
+      ]
+    },
+    {
+      "id": "arts-heritage-assets-accounting",
+      "sphere": "arts",
+      "kind": "concept",
+      "title": "Почему шедевр в отчёте музея может не стоить ничего",
+      "lede": "Музей обязан знать, что у него хранится. А вот цену картины, которую нельзя продать, бухгалтеру часто поставить неоткуда.",
+      "steps": [
+        "Обычную вещь записывают по цене покупки или рынка",
+        "Картину подарили сто лет назад, и чека нет",
+        "Похожих работ почти не продают, сравнить не с чем",
+        "Оценка всей коллекции стоит дорого и быстро устаревает",
+        "Поэтому многие правила разрешают описать вещь без суммы"
+      ],
+      "example": {
+        "text": "Британский регулятор отчётности отказался от плана заставить музеи оценить все коллекции, но потребовал описывать их состав и масштаб.",
+        "year": "2009"
+      },
+      "terms": [
+        {
+          "id": "heritage-asset",
+          "term": "Heritage asset",
+          "def": "Вещь, которую хранят ради знаний и культуры, а не ради дохода: картина, рукопись, старое здание."
+        },
+        {
+          "id": "capitalization-accounting",
+          "term": "Capitalization",
+          "def": "Записать вещь в баланс как имущество с денежной суммой. Для музейных коллекций это часто не обязательно."
+        }
+      ],
+      "links": [
+        {
+          "sphere": "finance",
+          "text": "По балансу музей может выглядеть бедным, хотя в залах висят бесценные вещи"
+        },
+        {
+          "sphere": "politics",
+          "text": "Без полного списка работ трудно проверить, как государство хранит общее имущество"
+        }
+      ],
+      "quiz": {
+        "q": "Картина стоит в отчёте музея без суммы. Что это обычно значит?",
+        "options": [
+          "Это подделка",
+          "Музей собирается её продать",
+          "Картину списали из-за повреждений",
+          "Цену нельзя надёжно определить, и правила позволяют её не указывать"
+        ],
+        "answer": 3,
+        "why": "Отсутствие суммы говорит о трудности оценки, а не о ценности самой картины."
+      },
+      "sources": [
+        {
+          "publisher": "Museums Association",
+          "title": "Accounting Standards Board drops rule on pricing assets",
+          "url": "https://www.museumsassociation.org/museums-journal/news/2009/11/29286-2/"
+        },
+        {
+          "publisher": "Wikipedia",
+          "title": "Heritage asset",
+          "url": "https://en.wikipedia.org/wiki/Heritage_asset"
+        },
+        {
+          "publisher": "PwC Viewpoint",
+          "title": "Works of art, historical treasures, and similar items",
+          "url": "https://viewpoint.pwc.com/dt/us/en/pwc/accounting_guides/not-for-profit-entities/Not-for-profit-entities/Nfp10_1/103_Works_of_art_10.html"
+        }
+      ]
     }
   ]
 }
